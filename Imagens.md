@@ -10,44 +10,63 @@ int luminosidade = 0;
 
 void setup()
 {
-  pinMode(A0, INPUT);
 
-  Serial.begin(9600);
+   pinMode(A0, INPUT);
 
-  pinMode(7, INPUT);
+   Serial.begin(9600);
 
-  Serial.begin(9600);
+   pinMode(7, INPUT);
 
-  pinMode(A5, INPUT);
+   Serial.begin(9600);
 
-  Serial.begin(9600);
+   pinMode(A5, INPUT);
+
+   Serial.begin(9600);
 
 
-  pinMode(11, OUTPUT);
+   pinMode(11, OUTPUT);
+
 }
 
+
 void loop()
+
 {
-  int foto = analogRead(A5);
+
+   int foto = analogRead(A5);
+
   luminosidade = analogRead(A0);
+ 
   bool Pir = digitalRead(7);
+ 
+   Serial.print("Sensor Phototransistor: ");
 
-  Serial.print("Sensor Phototransistor: ");
-  Serial.print(foto);
+   Serial.print(foto);
 
-  Serial.print(" Sensor de luminosidade LDR: ");
-  Serial.print(luminosidade);
+   Serial.print(" Sensor de luminosidade LDR: ");
 
-  Serial.print(" Sensor de movimento PIR: ");
-  Serial.println(Pir);
+   Serial.print(luminosidade);
+
+
+   Serial.print(" Sensor de movimento PIR: ");
+
+   Serial.println(Pir);
+ 
   
-  if (luminosidade < 500 && Pir == HIGH && foto >= 1020) {
-    digitalWrite(11, HIGH);
-    delay(1600);
-  } else {
-    digitalWrite(11, LOW);
-  }
-  delay(10); // Delay a little bit to improve simulation performance
+   if (luminosidade < 500 && Pir == HIGH && foto >= 1020) {
+
+     digitalWrite(11, HIGH);
+
+     delay(1600);
+
+   } else {
+
+     digitalWrite(11, LOW);
+
+   }
+
+   delay(10); // Delay a little bit to improve simulation performance
+
 }
 
 # Imagem do TinkerCad Abaixo:
