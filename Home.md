@@ -1,3 +1,3 @@
-# Bem vindo ao ObjetosInteligentes projeto,
+# Bem vindo ao ObjetosInteligentes projeto
 
-Trabalho feito por Krizhan Silva , Leonardo Batista e  Leonardo Leal 
+A ideia inicial é conectar o catálogo de livros de bibliotecas municipais e o usuário final, a fim de proporcionar uma maior facilidade para o empréstimo de livros. No momento que vivemos atualmente, não podemos causar aglomerações, portanto dar a possibilidade de escolher os livros à distância seria a solução ideal para quem deseja usufruir a leitura de livros físicos sem se expor ao risco de contrair o vírus covid-19.
