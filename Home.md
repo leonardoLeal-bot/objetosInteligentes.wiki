@@ -1,3 +1,3 @@
 # Bem vindo ao ObjetosInteligentes projeto
 
-A ideia inicial é conectar o catálogo de livros de bibliotecas municipais e o usuário final, a fim de proporcionar uma maior facilidade para o empréstimo de livros. No momento que vivemos atualmente, não podemos causar aglomerações, portanto dar a possibilidade de escolher os livros à distância seria a solução ideal para quem deseja usufruir a leitura de livros físicos sem se expor ao risco de contrair o vírus covid-19.
+A ideia inicial é desenvolver uma luz inteligente e independente que possa fornecer e se destacar das possíveis limitações físicas do nosso público-alvo. Ao desenvolver ferramentas que usam apenas movimento e luz, limitamos de forma satisfatória a usabilidade, o conforto e a segurança como as principais vantagens.
