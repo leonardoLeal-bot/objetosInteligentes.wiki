@@ -11,11 +11,17 @@ int luminosidade = 0;
 void setup()
 {
   pinMode(A0, INPUT);
+
   Serial.begin(9600);
+
   pinMode(7, INPUT);
+
   Serial.begin(9600);
+
   pinMode(A5, INPUT);
+
   Serial.begin(9600);
+
 
   pinMode(11, OUTPUT);
 }
