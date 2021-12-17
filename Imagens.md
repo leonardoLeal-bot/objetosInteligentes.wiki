@@ -2,7 +2,7 @@
 
 ![](https://github.com/leonardoLeal-bot/objetosInteligentes/blob/main/wiki_image/Screenshot_1.png)
 
-## Código pro escrito:
+## Código por escrito:
 // fotorresistor e sensor de movimento PIR
 //
 int luminosidade = 0;
